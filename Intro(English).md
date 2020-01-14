@@ -4,7 +4,7 @@
 # Your First Divine Weapon
   Greetings, Friend.  
   I am world artisan Taoism DeepLake, and I have visited your wonderful world.
-  We world artisans, also known as modders, bring modifications to worlds. Your world is probably filled with all kinds of modifications now.  
+  We world artisans, also known as modders, bring modifications to worlds. Anyway, your world is probably filled with all kinds of modifications already.  
   I hereby present you my gift - the Divine Weapons.  
 
   Dig down.  
