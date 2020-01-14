@@ -51,4 +51,4 @@
   Last but not least, a spell of blessing is enclosed.
 
 
-  [Future shifts, Divine watches](https://www.curseforge.com/minecraft/mc-mods/divineweapon)
+  [Future shifts, Divine lasts](https://www.curseforge.com/minecraft/mc-mods/divineweapon)
