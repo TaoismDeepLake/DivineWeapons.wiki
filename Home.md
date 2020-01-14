@@ -1,5 +1,5 @@
-> 中文版玩家可直接移步MC百科页面：
-> Chinese version:
+> 中文百科
+> (Chinese wiki):
 > https://www.mcmod.cn/class/1989.html
 
 Welcome to the DivineWeapons wiki!
